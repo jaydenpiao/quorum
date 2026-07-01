@@ -27,7 +27,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       QUORUM_RELEASE_TAG: v0.6.8
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Validate script syntax
         run: bash -n scripts/check_live_release.sh
